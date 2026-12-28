@@ -6,8 +6,9 @@ authors:
   - family-names: Rohe
     given-names: Cornelius
     affiliation: "Baumratgeber, Düsseldorf"
-date-released: "2026-12-27"
-version: "2026-12-27"
+date-released: "2026-12-28"
+version: "2026-12-28"
+license: CC-BY-4.0
 url: "https://www.baumratgeber.de/baumschutz/nrw/"
 keywords:
   - Baumschutzsatzung

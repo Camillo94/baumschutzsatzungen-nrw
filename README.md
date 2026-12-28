@@ -2,12 +2,12 @@
 
 Was kostet die Genehmigung, einen Baum zu fällen? Ab welchem Stammumfang ist ein Baum geschützt? Wie lange dauert der Antrag? Diese Tabelle vergleicht 92 Städte und Gemeinden in Nordrhein-Westfalen mit Baumschutzsatzung und zehn ohne.
 
-Die Tabelle mit Erklärungen steht auf [www.baumratgeber.de/baumschutz/nrw/](https://www.baumratgeber.de/baumschutz/nrw/). Dort liegt immer der neueste Stand.
+Die Tabelle mit Erklärungen steht auf [www.baumratgeber.de/baumschutz/nrw/](https://www.baumratgeber.de/baumschutz/nrw/). Dort liegt immer der neueste Stand. Städte aus anderen Bundesländern enthält der [Baumschutz-Atlas Deutschland](https://www.baumratgeber.de/baumschutz/deutschland/).
 
 ## Einige Ergebnisse (Stand Dezember 2026)
 
 - In Köln kostet die Genehmigung für einen Baum 233,20 Euro. Das ist die höchste veröffentlichte Gebühr.
-- In 17 Städten ist die Genehmigung kostenlos, 39 veröffentlichen keinen Betrag.
+- In 18 Städten ist die Genehmigung kostenlos. Bei 38 haben wir keinen veröffentlichten Betrag gefunden.
 - 56 der 92 Städte schützen Bäume ab 80 Zentimetern Stammumfang. Die Spanne reicht von 60 bis 150 Zentimetern.
 - In sieben Städten gilt der Antrag als genehmigt, wenn die Stadt nicht rechtzeitig entscheidet.
 
@@ -33,6 +33,10 @@ Die Tabelle mit Erklärungen steht auf [www.baumratgeber.de/baumschutz/nrw/](htt
 | Nadelbäume ausgenommen | ja oder nein. Einzelne Arten wie die Eibe können trotzdem geschützt sein |
 | Satzung (amtliche Fassung) | Link zur Quelle der Stadt |
 | Regeln geprüft am | Tag der letzten Prüfung |
+| Bundesland | immer Nordrhein-Westfalen |
+| Kreis | Kreis der Stadt, leer bei kreisfreien Städten und wo er noch nicht erfasst ist |
+| Rechtsform | Satzung oder Verordnung |
+| Zahl der Ersatzbäume | von uns eingeordnet: steigt mit dem Stammumfang, ein Ersatzbaum je Baum oder Einzelfall |
 
 ## Beispielzeilen
 
@@ -51,7 +55,7 @@ Die Tabelle ist keine Rechtsberatung. Verbindlich sind die Satzung und die Ausku
 
 ## Nutzung und Quellenangabe
 
-Sie dürfen die Daten mit Quellenangabe „baumratgeber.de“ und Link auf [www.baumratgeber.de/baumschutz/nrw/](https://www.baumratgeber.de/baumschutz/nrw/) verwenden.
+Die Daten stehen unter der Lizenz [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de). Sie dürfen sie mit Quellenangabe „baumratgeber.de“ und Link auf [www.baumratgeber.de/baumschutz/nrw/](https://www.baumratgeber.de/baumschutz/nrw/) frei verwenden, auch gewerblich.
 
 Zitiervorschlag:
 
