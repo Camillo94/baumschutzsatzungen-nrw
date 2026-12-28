@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Bitte nennen Sie baumratgeber.de als Quelle und verlinken Sie die Seite."
+type: dataset
+title: "Baumschutzsatzungen in NRW: Gebühren, Stammumfang und Bearbeitungszeiten"
+authors:
+  - family-names: Rohe
+    given-names: Cornelius
+    affiliation: "Baumratgeber, Düsseldorf"
+date-released: "2026-12-27"
+version: "2026-12-27"
+url: "https://www.baumratgeber.de/baumschutz/nrw/"
+keywords:
+  - Baumschutzsatzung
+  - Fällgenehmigung
+  - Nordrhein-Westfalen
+  - Stammumfang
